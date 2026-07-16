@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for the Mobile Workspace Android application, published by UAS Doctoral Tech.">
+  <title>Privacy Policy | Mobile Workspace</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --canvas: #f7f5f0;
+      --surface: #ffffff;
+      --ink: #1f211f;
+      --muted: #616761;
+      --line: #dedfd9;
+      --accent: #14845f;
+      --accent-soft: #e5f3ec;
+      --shadow: 0 18px 50px rgba(31, 33, 31, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    a {
+      color: #0b6e50;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      text-decoration-thickness: 2px;
+    }
+
+    .page-shell {
+      width: min(920px, calc(100% - 32px));
+      margin: 48px auto;
+    }
+
+    .policy-card {
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    header {
+      padding: 52px 56px 42px;
+      background: linear-gradient(135deg, #ffffff 0%, var(--accent-soft) 100%);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 750;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2 {
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.2rem, 7vw, 4rem);
+    }
+
+    .subtitle {
+      max-width: 690px;
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    .identity-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px 28px;
+      margin-top: 30px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(20, 132, 95, 0.2);
+    }
+
+    .identity-item {
+      margin: 0;
+    }
+
+    .identity-item strong {
+      display: block;
+      margin-bottom: 2px;
+      font-size: 0.78rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    main {
+      padding: 18px 56px 56px;
+    }
+
+    nav {
+      margin: 24px 0 34px;
+      padding: 20px 22px;
+      background: #fafaf7;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+    }
+
+    nav strong {
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    nav ul {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 4px 24px;
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    section {
+      scroll-margin-top: 24px;
+      padding: 28px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    section:first-of-type {
+      border-top: 0;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 1.5rem;
+    }
+
+    p,
+    ul {
+      margin-top: 0;
+    }
+
+    ul {
+      padding-left: 22px;
+    }
+
+    li + li {
+      margin-top: 7px;
+    }
+
+    .notice {
+      margin: 18px 0 0;
+      padding: 18px 20px;
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+    }
+
+    .data-table-wrap {
+      overflow-x: auto;
+      margin-top: 20px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 620px;
+    }
+
+    th,
+    td {
+      padding: 14px 16px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+    }
+
+    th {
+      background: #fafaf7;
+      font-size: 0.86rem;
+    }
+
+    tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .contact-box {
+      padding: 22px;
+      background: #fafaf7;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+    }
+
+    footer {
+      padding: 24px 56px;
+      color: var(--muted);
+      background: #fafaf7;
+      border-top: 1px solid var(--line);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 680px) {
+      .page-shell {
+        width: min(100% - 20px, 920px);
+        margin: 10px auto;
+      }
+
+      .policy-card {
+        border-radius: 18px;
+      }
+
+      header,
+      main,
+      footer {
+        padding-left: 24px;
+        padding-right: 24px;
+      }
+
+      header {
+        padding-top: 34px;
+      }
+
+      .identity-grid,
+      nav ul {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+
+      .page-shell {
+        width: 100%;
+        margin: 0;
+      }
+
+      .policy-card {
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+      }
+
+      nav {
+        display: none;
+      }
+
+      a {
+        color: inherit;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <article class="policy-card">
+      <header>
+        <p class="eyebrow">Mobile Workspace</p>
+        <h1>Privacy Policy</h1>
+        <p class="subtitle">
+          This policy explains how the Mobile Workspace Android application accesses, uses,
+          transmits, stores, and deletes information.
+        </p>
+        <div class="identity-grid" aria-label="Policy details">
+          <p class="identity-item"><strong>Developer</strong>Shahzaib Abbas Qumber</p>
+          <p class="identity-item"><strong>Publisher</strong>UAS Doctoral Tech</p>
+          <p class="identity-item"><strong>Effective date</strong><time datetime="2026-07-17">July 17, 2026</time></p>
+          <p class="identity-item"><strong>Contact</strong><a href="mailto:shahzaib.abbas@hotmail.com">shahzaib.abbas@hotmail.com</a></p>
+        </div>
+      </header>
+
+      <main>
+        <nav aria-label="Policy contents">
+          <strong>Contents</strong>
+          <ul>
+            <li><a href="#scope">Scope</a></li>
+            <li><a href="#information">Information processed</a></li>
+            <li><a href="#use">How information is used</a></li>
+            <li><a href="#third-parties">Data transmission and third parties</a></li>
+            <li><a href="#storage">Local storage and security</a></li>
+            <li><a href="#retention">Retention and deletion</a></li>
+            <li><a href="#choices">Your choices and rights</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <section id="scope">
+          <h2>1. Scope</h2>
+          <p>
+            This Privacy Policy applies to Mobile Workspace, package name
+            <code>com.mobileworkspace.app</code>. Mobile Workspace is an independent application
+            published by UAS Doctoral Tech and developed by Shahzaib Abbas Qumber. It is not
+            affiliated with, endorsed by, or sponsored by OpenAI.
+          </p>
+          <p>
+            Mobile Workspace is a bring-your-own-key client. Live AI features require an OpenAI
+            API key supplied by the user. Demo mode can be used without providing an API key.
+          </p>
+        </section>
+
+        <section id="information">
+          <h2>2. Information processed</h2>
+          <p>The app processes the following information only when you choose the related feature:</p>
+          <div class="data-table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Information</th>
+                  <th>Purpose</th>
+                  <th>Where it goes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>OpenAI API key</td>
+                  <td>Authenticates requests made through your OpenAI API project.</td>
+                  <td>Encrypted local storage and OpenAI when a live request is made.</td>
+                </tr>
+                <tr>
+                  <td>Prompts and conversation context</td>
+                  <td>Generates the response you request and displays the current workspace.</td>
+                  <td>OpenAI when you submit a live request.</td>
+                </tr>
+                <tr>
+                  <td>Selected text or code files</td>
+                  <td>Adds user-selected file content as context for a request.</td>
+                  <td>OpenAI only when you attach the file and submit the request.</td>
+                </tr>
+                <tr>
+                  <td>Voice input and transcript</td>
+                  <td>Converts speech into text for a draft prompt.</td>
+                  <td>Your device's installed speech-recognition provider; the app receives the resulting transcript.</td>
+                </tr>
+                <tr>
+                  <td>Model preference</td>
+                  <td>Remembers the OpenAI model selected in Settings.</td>
+                  <td>Stored locally in the app's private storage.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="notice">
+            Mobile Workspace does not include advertising or analytics SDKs, does not use the
+            Android advertising ID, and does not sell personal information.
+          </p>
+        </section>
+
+        <section id="use">
+          <h2>3. How information is used</h2>
+          <p>The information above is used only to:</p>
+          <ul>
+            <li>authenticate user-requested OpenAI API calls;</li>
+            <li>generate and display responses requested by the user;</li>
+            <li>include a user-selected file or speech transcript as request context;</li>
+            <li>operate the conversation, task, file-review, demo, and settings experiences; and</li>
+            <li>protect the locally stored API key.</li>
+          </ul>
+          <p>
+            The developer does not use this information for advertising, cross-app tracking,
+            profiling, or sale.
+          </p>
+        </section>
+
+        <section id="third-parties">
+          <h2>4. Data transmission and third parties</h2>
+          <p>
+            When you start a live request, Mobile Workspace sends your API key, selected model,
+            prompt, relevant conversation context, and any file content you chose to attach
+            directly to OpenAI over encrypted HTTPS. The developer does not operate an
+            intermediate conversation server and does not receive a copy of those requests.
+          </p>
+          <p>
+            OpenAI processes API data under the agreements, controls, and retention settings that
+            apply to your OpenAI API account. For more information, review OpenAI's
+            <a href="https://platform.openai.com/docs/models/default-usage-policies-by-endpoint" target="_blank" rel="noopener noreferrer">API data controls</a>
+            and <a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noopener noreferrer">privacy policy</a>.
+          </p>
+          <p>
+            Voice input launches the speech-recognition service available on your Android device.
+            That service may process audio or transcripts under its own privacy terms. Mobile
+            Workspace does not declare Android microphone permission and receives only the result
+            returned by the speech-recognition service.
+          </p>
+          <p>
+            File selection uses Android's system document picker. The app accesses only the file
+            you choose and only for the feature you initiated.
+          </p>
+        </section>
+
+        <section id="storage">
+          <h2>5. Local storage and security</h2>
+          <ul>
+            <li>The OpenAI API key is encrypted using Android Keystore.</li>
+            <li>The encrypted key and model preference are stored in the app's private device storage.</li>
+            <li>Android backup is disabled for Mobile Workspace.</li>
+            <li>Network requests made by the app require encrypted HTTPS connections.</li>
+            <li>The app is designed not to place the API key in analytics or application logs.</li>
+          </ul>
+          <p>
+            No storage or transmission method can guarantee absolute security. Do not submit
+            secrets, personal information, or files that you are not authorized to send to OpenAI
+            or to your device's speech-recognition provider.
+          </p>
+        </section>
+
+        <section id="retention">
+          <h2>6. Retention and deletion</h2>
+          <p>
+            The encrypted API key remains on the device until you choose
+            <strong>Settings → Disconnect OpenAI</strong>, clear the app's data, or uninstall the
+            app. The selected model preference remains until app data is cleared or the app is
+            uninstalled.
+          </p>
+          <p>
+            Current messages and attachment content are maintained for the active app session and
+            are not stored on a developer-operated conversation server. OpenAI may retain API data
+            according to the controls, legal requirements, and settings applicable to your OpenAI
+            API account. Requests concerning data held by OpenAI should be made through OpenAI's
+            published account and privacy channels.
+          </p>
+        </section>
+
+        <section id="choices">
+          <h2>7. Your choices and rights</h2>
+          <ul>
+            <li>Use demo mode to explore the app without sending prompts or files to OpenAI.</li>
+            <li>Do not attach a file or use voice input if you do not want that data processed.</li>
+            <li>Remove the locally stored API key through <strong>Settings → Disconnect OpenAI</strong>.</li>
+            <li>Clear app data or uninstall Mobile Workspace to remove its local information.</li>
+          </ul>
+          <p>
+            Depending on where you live, you may have rights to request access, correction,
+            deletion, restriction, or objection concerning personal information handled by the
+            developer. Contact us using the address below. Because the developer does not receive
+            or store your OpenAI prompts on a developer server, requests concerning OpenAI-held
+            data must also be directed to OpenAI.
+          </p>
+        </section>
+
+        <section id="children">
+          <h2>8. Children</h2>
+          <p>
+            Mobile Workspace is intended for adults and is not designed for children. The app is
+            not knowingly used to collect personal information from children. If you believe a
+            child has provided information directly to the developer, contact us so the matter can
+            be reviewed and handled appropriately.
+          </p>
+        </section>
+
+        <section id="changes">
+          <h2>9. Changes to this policy</h2>
+          <p>
+            This policy may be updated when the app's features, service providers, data practices,
+            or legal requirements change. The effective date at the top of this page will be
+            revised, and material changes will be communicated through the app or its store
+            listing where appropriate.
+          </p>
+        </section>
+
+        <section id="contact">
+          <h2>10. Contact</h2>
+          <div class="contact-box">
+            <strong>Shahzaib Abbas Qumber</strong><br>
+            UAS Doctoral Tech<br>
+            Privacy and support email:
+            <a href="mailto:shahzaib.abbas@hotmail.com">shahzaib.abbas@hotmail.com</a>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        Privacy Policy version 1.0 · Mobile Workspace · UAS Doctoral Tech
+      </footer>
+    </article>
+  </div>
+</body>
+</html>
