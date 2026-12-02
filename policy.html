@@ -22,8 +22,10 @@
       box-sizing: border-box;
     }
 
-    html {
-      scroll-behavior: smooth;
+    @media (prefers-reduced-motion: no-preference) {
+      html {
+        scroll-behavior: smooth;
+      }
     }
 
     body {
@@ -42,6 +44,11 @@
 
     a:hover {
       text-decoration-thickness: 2px;
+    }
+
+    a[href^="mailto:"],
+    code {
+      overflow-wrap: anywhere;
     }
 
     .page-shell {
@@ -173,7 +180,7 @@
     }
 
     .data-table-wrap {
-      overflow-x: auto;
+      overflow: hidden;
       margin-top: 20px;
       border: 1px solid var(--line);
       border-radius: 14px;
@@ -182,7 +189,7 @@
     table {
       width: 100%;
       border-collapse: collapse;
-      min-width: 620px;
+      overflow-wrap: anywhere;
     }
 
     th,
@@ -193,13 +200,21 @@
       border-bottom: 1px solid var(--line);
     }
 
-    th {
+    thead th {
       background: #fafaf7;
       font-size: 0.86rem;
     }
 
-    tr:last-child td {
+    tbody th {
+      font-weight: inherit;
+    }
+
+    tbody tr:last-child > * {
       border-bottom: 0;
+    }
+
+    .table-cell-label {
+      display: none;
     }
 
     .contact-box {
@@ -241,6 +256,44 @@
       .identity-grid,
       nav ul {
         grid-template-columns: 1fr;
+      }
+    }
+
+    @media screen and (max-width: 680px) {
+      table,
+      tbody,
+      tbody tr,
+      tbody th,
+      tbody td,
+      .table-cell-label {
+        display: block;
+      }
+
+      thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+      }
+
+      tbody th,
+      tbody td {
+        padding: 8px 12px;
+        border-bottom: 0;
+      }
+
+      tbody tr + tr {
+        border-top: 1px solid var(--line);
+      }
+
+      tbody th {
+        background: #fafaf7;
+      }
+
+      tbody th,
+      .table-cell-label {
+        font-weight: 600;
       }
     }
 
@@ -299,6 +352,8 @@
             <li><a href="#storage">Local storage and security</a></li>
             <li><a href="#retention">Retention and deletion</a></li>
             <li><a href="#choices">Your choices and rights</a></li>
+            <li><a href="#children">Children</a></li>
+            <li><a href="#changes">Changes to this policy</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </nav>
@@ -321,39 +376,69 @@
           <h2>2. Information processed</h2>
           <p>The app processes the following information only when you choose the related feature:</p>
           <div class="data-table-wrap">
-            <table>
+            <table role="table">
               <thead>
                 <tr>
-                  <th>Information</th>
-                  <th>Purpose</th>
-                  <th>Where it goes</th>
+                  <th scope="col">Information</th>
+                  <th scope="col">Purpose</th>
+                  <th scope="col">Where it goes</th>
                 </tr>
               </thead>
-              <tbody>
-                <tr>
-                  <td>OpenAI API key</td>
-                  <td>Authenticates requests made through your OpenAI API project.</td>
-                  <td>Encrypted local storage and OpenAI when a live request is made.</td>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th scope="row" role="rowheader">OpenAI API key</th>
+                  <td role="cell">
+                    <span class="table-cell-label" aria-hidden="true">Purpose</span>
+                    Authenticates requests made through your OpenAI API project.
+                  </td>
+                  <td role="cell">
+                    <span class="table-cell-label" aria-hidden="true">Where it goes</span>
+                    Encrypted local storage and OpenAI when a live request is made.
+                  </td>
                 </tr>
-                <tr>
-                  <td>Prompts and conversation context</td>
-                  <td>Generates the response you request and displays the current workspace.</td>
-                  <td>OpenAI when you submit a live request.</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Prompts and conversation context</th>
+                  <td role="cell">
+                    <span class="table-cell-label" aria-hidden="true">Purpose</span>
+                    Generates the response you request and displays the current workspace.
+                  </td>
+                  <td role="cell">
+                    <span class="table-cell-label" aria-hidden="true">Where it goes</span>
+                    OpenAI when you submit a live request.
+                  </td>
                 </tr>
-                <tr>
-                  <td>Selected text or code files</td>
-                  <td>Adds user-selected file content as context for a request.</td>
-                  <td>OpenAI only when you attach the file and submit the request.</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Selected text or code files</th>
+                  <td role="cell">
+                    <span class="table-cell-label" aria-hidden="true">Purpose</span>
+                    Adds user-selected file content as context for a request.
+                  </td>
+                  <td role="cell">
+                    <span class="table-cell-label" aria-hidden="true">Where it goes</span>
+                    OpenAI only when you attach the file and submit the request.
+                  </td>
                 </tr>
-                <tr>
-                  <td>Voice input and transcript</td>
-                  <td>Converts speech into text for a draft prompt.</td>
-                  <td>Your device's installed speech-recognition provider; the app receives the resulting transcript.</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Voice input and transcript</th>
+                  <td role="cell">
+                    <span class="table-cell-label" aria-hidden="true">Purpose</span>
+                    Converts speech into text for a draft prompt.
+                  </td>
+                  <td role="cell">
+                    <span class="table-cell-label" aria-hidden="true">Where it goes</span>
+                    Your device's installed speech-recognition provider; the app receives the resulting transcript.
+                  </td>
                 </tr>
-                <tr>
-                  <td>Model preference</td>
-                  <td>Remembers the OpenAI model selected in Settings.</td>
-                  <td>Stored locally in the app's private storage.</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Model preference</th>
+                  <td role="cell">
+                    <span class="table-cell-label" aria-hidden="true">Purpose</span>
+                    Remembers the OpenAI model selected in Settings.
+                  </td>
+                  <td role="cell">
+                    <span class="table-cell-label" aria-hidden="true">Where it goes</span>
+                    Stored locally in the app's private storage.
+                  </td>
                 </tr>
               </tbody>
             </table>
@@ -391,7 +476,7 @@
           <p>
             OpenAI processes API data under the agreements, controls, and retention settings that
             apply to your OpenAI API account. For more information, review OpenAI's
-            <a href="https://platform.openai.com/docs/models/default-usage-policies-by-endpoint" target="_blank" rel="noopener noreferrer">API data controls</a>
+            <a href="https://developers.openai.com/api/docs/guides/your-data" target="_blank" rel="noopener noreferrer">API data controls</a>
             and <a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noopener noreferrer">privacy policy</a>.
           </p>
           <p>
